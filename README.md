@@ -132,3 +132,7 @@ During development the available workspace was Linux without Swift or macOS fram
 ## Compared with VLC
 
 MarkerPlayer uses AVFoundation's local codec and container support. It has no second playback engine, VLC filters, streaming, disc playback, casting, transcoding, or broad support for containers such as MKV, AVI, and WebM. The `PlaybackEngine` protocol isolates playback for a future engine. System Picture in Picture depends on macOS and uses the system's video layer. The review overlay and SRT subtitles stay in the main window, and subtitle delay is applied there. For sources without native frame stepping, MarkerPlayer falls back to seeking by nominal frame duration.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
